@@ -7,6 +7,9 @@
 /* loco:679237f6daa3807fa008b175 */
 "buttonClose" = "Sulje";
 
+/* loco:6aabdb5b079d6af54808d382 */
+"buttonCopy" = "Kopioi";
+
 /* loco:684003a81687be54da004145 */
 "buttonCreateAccount" = "Luo tili";
 
@@ -42,6 +45,24 @@
 
 /* loco:67beed7f8291a886220faf53 */
 "buttonYes" = "Kyllä";
+
+/* loco:6a97ff0de31a9a18640e0262 */
+"confirmLogoutDescription" = "Haluatko varmasti kirjautua ulos tililtä %@?";
+
+/* loco:6a980217030c84fddc06b772 */
+"confirmLogoutTitle" = "Kirjaudu ulos";
+
+/* loco:6a4b9e65ac8f970c1e0773d4 */
+"deleteButton" = "Poista";
+
+/* loco:6a4b9ddc111a71c69f0998f2 */
+"edit" = "Muokkaa";
+
+/* loco:6ae45822ddbe02f67c03bab5 */
+"emailAlreadyUsed" = "Sähköpostiosoite on jo käytössä";
+
+/* loco:6ae45674ddbe02f67c03bab2 */
+"emailInvalid" = "Sähköpostiosoite on virheellinen";
 
 /* loco:69034202d376234eaa0ec552 */
 "errorAppIntegrity" = "Laitettasi ei tunnisteta turvalliseksi";

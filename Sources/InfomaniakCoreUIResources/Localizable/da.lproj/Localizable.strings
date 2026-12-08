@@ -7,6 +7,9 @@
 /* loco:679237f6daa3807fa008b175 */
 "buttonClose" = "Luk";
 
+/* loco:6aabdb5b079d6af54808d382 */
+"buttonCopy" = "Kopiér";
+
 /* loco:684003a81687be54da004145 */
 "buttonCreateAccount" = "Opret en konto";
 
@@ -42,6 +45,24 @@
 
 /* loco:67beed7f8291a886220faf53 */
 "buttonYes" = "Ja";
+
+/* loco:6a97ff0de31a9a18640e0262 */
+"confirmLogoutDescription" = "Er du sikker på, at du vil logge ud fra %@?";
+
+/* loco:6a980217030c84fddc06b772 */
+"confirmLogoutTitle" = "Log ud";
+
+/* loco:6a4b9e65ac8f970c1e0773d4 */
+"deleteButton" = "Slet";
+
+/* loco:6a4b9ddc111a71c69f0998f2 */
+"edit" = "Rediger";
+
+/* loco:6ae45822ddbe02f67c03bab5 */
+"emailAlreadyUsed" = "E-mailadressen er allerede i brug";
+
+/* loco:6ae45674ddbe02f67c03bab2 */
+"emailInvalid" = "E-mailadressen er ugyldig";
 
 /* loco:69034202d376234eaa0ec552 */
 "errorAppIntegrity" = "Din enhed genkendes ikke som sikker";

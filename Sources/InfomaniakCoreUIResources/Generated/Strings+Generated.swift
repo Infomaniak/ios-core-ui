@@ -16,6 +16,8 @@ public enum CoreUILocalizable {
   public static let buttonCancel = CoreUILocalizable.tr("Localizable", "buttonCancel", fallback: "Cancel")
   /// loco:679237f6daa3807fa008b175
   public static let buttonClose = CoreUILocalizable.tr("Localizable", "buttonClose", fallback: "Close")
+  /// loco:6aabdb5b079d6af54808d382
+  public static let buttonCopy = CoreUILocalizable.tr("Localizable", "buttonCopy", fallback: "Copy")
   /// loco:684003a81687be54da004145
   public static let buttonCreateAccount = CoreUILocalizable.tr("Localizable", "buttonCreateAccount", fallback: "Create an account")
   /// loco:67ac7d178defcfcd7806e182
@@ -40,6 +42,20 @@ public enum CoreUILocalizable {
   public static let buttonUploadFromGallery = CoreUILocalizable.tr("Localizable", "buttonUploadFromGallery", fallback: "Photo and video gallery")
   /// loco:67beed7f8291a886220faf53
   public static let buttonYes = CoreUILocalizable.tr("Localizable", "buttonYes", fallback: "Yes")
+  /// loco:6a97ff0de31a9a18640e0262
+  public static func confirmLogoutDescription(_ p1: Any) -> String {
+    return CoreUILocalizable.tr("Localizable", "confirmLogoutDescription", String(describing: p1), fallback: "Are you sure you want to log out from %@?")
+  }
+  /// loco:6a980217030c84fddc06b772
+  public static let confirmLogoutTitle = CoreUILocalizable.tr("Localizable", "confirmLogoutTitle", fallback: "Log out")
+  /// loco:6a4b9e65ac8f970c1e0773d4
+  public static let deleteButton = CoreUILocalizable.tr("Localizable", "deleteButton", fallback: "Delete")
+  /// loco:6a4b9ddc111a71c69f0998f2
+  public static let edit = CoreUILocalizable.tr("Localizable", "edit", fallback: "Edit")
+  /// loco:6ae45822ddbe02f67c03bab5
+  public static let emailAlreadyUsed = CoreUILocalizable.tr("Localizable", "emailAlreadyUsed", fallback: "The email is already used")
+  /// loco:6ae45674ddbe02f67c03bab2
+  public static let emailInvalid = CoreUILocalizable.tr("Localizable", "emailInvalid", fallback: "The email is invalid")
   /// loco:69034202d376234eaa0ec552
   public static let errorAppIntegrity = CoreUILocalizable.tr("Localizable", "errorAppIntegrity", fallback: "Your device is not recognized as safe")
   /// loco:676538295907d1ab51014ae2
