@@ -7,6 +7,9 @@
 /* loco:679237f6daa3807fa008b175 */
 "buttonClose" = "Chiudere";
 
+/* loco:6aabdb5b079d6af54808d382 */
+"buttonCopy" = "Copia";
+
 /* loco:684003a81687be54da004145 */
 "buttonCreateAccount" = "Crea un account";
 

@@ -16,6 +16,8 @@ public enum CoreUILocalizable {
   public static let buttonCancel = CoreUILocalizable.tr("Localizable", "buttonCancel", fallback: "Cancel")
   /// loco:679237f6daa3807fa008b175
   public static let buttonClose = CoreUILocalizable.tr("Localizable", "buttonClose", fallback: "Close")
+  /// loco:6aabdb5b079d6af54808d382
+  public static let buttonCopy = CoreUILocalizable.tr("Localizable", "buttonCopy", fallback: "Copy")
   /// loco:684003a81687be54da004145
   public static let buttonCreateAccount = CoreUILocalizable.tr("Localizable", "buttonCreateAccount", fallback: "Create an account")
   /// loco:67ac7d178defcfcd7806e182
