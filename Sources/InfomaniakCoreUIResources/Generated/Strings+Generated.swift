@@ -43,8 +43,8 @@ public enum CoreUILocalizable {
   /// loco:67beed7f8291a886220faf53
   public static let buttonYes = CoreUILocalizable.tr("Localizable", "buttonYes", fallback: "Yes")
   /// loco:6a97ff0de31a9a18640e0262
-  public static func confirmLogoutDescription(_ p1: UnsafePointer<CChar>) -> String {
-    return CoreUILocalizable.tr("Localizable", "confirmLogoutDescription", p1, fallback: "Are you sure you want to log out from %s?")
+  public static func confirmLogoutDescription(_ p1: Any) -> String {
+    return CoreUILocalizable.tr("Localizable", "confirmLogoutDescription", String(describing: p1), fallback: "Are you sure you want to log out from %@?")
   }
   /// loco:6a980217030c84fddc06b772
   public static let confirmLogoutTitle = CoreUILocalizable.tr("Localizable", "confirmLogoutTitle", fallback: "Log out")

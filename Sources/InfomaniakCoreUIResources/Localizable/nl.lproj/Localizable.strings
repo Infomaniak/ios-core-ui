@@ -47,7 +47,7 @@
 "buttonYes" = "Ja";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "Weet u zeker dat u wilt afmelden bij %s?";
+"confirmLogoutDescription" = "Weet u zeker dat u wilt afmelden bij %@?";
 
 /* loco:6a980217030c84fddc06b772 */
 "confirmLogoutTitle" = "Afmelden";

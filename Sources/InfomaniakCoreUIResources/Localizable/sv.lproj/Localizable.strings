@@ -47,7 +47,7 @@
 "buttonYes" = "Ja";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "Är du säker på att du vill logga ut från %s?";
+"confirmLogoutDescription" = "Är du säker på att du vill logga ut från %@?";
 
 /* loco:6a980217030c84fddc06b772 */
 "confirmLogoutTitle" = "Logga ut";

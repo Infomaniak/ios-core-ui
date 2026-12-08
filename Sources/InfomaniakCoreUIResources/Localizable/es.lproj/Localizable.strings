@@ -47,7 +47,7 @@
 "buttonYes" = "Sí";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "¿Seguro que quieres desconectarte de %s?";
+"confirmLogoutDescription" = "¿Seguro que quieres desconectarte de %@?";
 
 /* loco:6a980217030c84fddc06b772 */
 "confirmLogoutTitle" = "Cerrar sesión";

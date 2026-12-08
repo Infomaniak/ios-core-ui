@@ -47,7 +47,7 @@
 "buttonYes" = "Ναι";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "Είστε βέβαιοι ότι θέλετε να αποσυνδεθείτε από %s;";
+"confirmLogoutDescription" = "Είστε βέβαιοι ότι θέλετε να αποσυνδεθείτε από %@;";
 
 /* loco:6a980217030c84fddc06b772 */
 "confirmLogoutTitle" = "Αποσύνδεση";
