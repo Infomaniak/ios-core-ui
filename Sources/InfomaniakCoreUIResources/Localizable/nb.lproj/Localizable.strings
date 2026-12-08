@@ -46,6 +46,24 @@
 /* loco:67beed7f8291a886220faf53 */
 "buttonYes" = "Ja";
 
+/* loco:6a97ff0de31a9a18640e0262 */
+"confirmLogoutDescription" = "Er du sikker på at du vil logge ut fra %s?";
+
+/* loco:6a980217030c84fddc06b772 */
+"confirmLogoutTitle" = "Logg ut";
+
+/* loco:6a4b9e65ac8f970c1e0773d4 */
+"deleteButton" = "Slett";
+
+/* loco:6a4b9ddc111a71c69f0998f2 */
+"edit" = "Rediger";
+
+/* loco:6ae45822ddbe02f67c03bab5 */
+"emailAlreadyUsed" = "E-postadressen er allerede i bruk";
+
+/* loco:6ae45674ddbe02f67c03bab2 */
+"emailInvalid" = "E-postadressen er ugyldig";
+
 /* loco:69034202d376234eaa0ec552 */
 "errorAppIntegrity" = "Enheten din er ikke gjenkjent som trygg";
 

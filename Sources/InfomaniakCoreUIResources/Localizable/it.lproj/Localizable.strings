@@ -46,6 +46,24 @@
 /* loco:67beed7f8291a886220faf53 */
 "buttonYes" = "Sì";
 
+/* loco:6a97ff0de31a9a18640e0262 */
+"confirmLogoutDescription" = "Sei sicuro di volerti disconnettere da %s?";
+
+/* loco:6a980217030c84fddc06b772 */
+"confirmLogoutTitle" = "Disconnettersi";
+
+/* loco:6a4b9e65ac8f970c1e0773d4 */
+"deleteButton" = "Elimina";
+
+/* loco:6a4b9ddc111a71c69f0998f2 */
+"edit" = "Modifica";
+
+/* loco:6ae45822ddbe02f67c03bab5 */
+"emailAlreadyUsed" = "L’e-mail è già utilizzata";
+
+/* loco:6ae45674ddbe02f67c03bab2 */
+"emailInvalid" = "L’e-mail non è valida";
+
 /* loco:69034202d376234eaa0ec552 */
 "errorAppIntegrity" = "Il dispositivo non è riconosciuto come sicuro";
 
