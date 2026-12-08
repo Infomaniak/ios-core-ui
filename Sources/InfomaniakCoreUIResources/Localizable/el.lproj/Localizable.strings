@@ -16,6 +16,8 @@
 /* loco:67ac7d178defcfcd7806e182 */
 "buttonLater" = "Αργότερα";
 
+"buttonLogOut" = "Αποσύνδεση";
+
 /* loco:6840035e1687be54da004142 */
 "buttonLogin" = "Σύνδεση";
 
@@ -47,10 +49,10 @@
 "buttonYes" = "Ναι";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "Είστε βέβαιοι ότι θέλετε να αποσυνδεθείτε από %@;";
+"confirmLogoutDescription" = "Είστε βέβαιοι ότι θέλετε να αποσυνδεθείτε;";
 
 /* loco:6a980217030c84fddc06b772 */
-"confirmLogoutTitle" = "Αποσύνδεση";
+"confirmLogoutTitle" = "Αποσύνδεση λογαριασμού “%@”";
 
 /* loco:6a4b9e65ac8f970c1e0773d4 */
 "deleteButton" = "Διαγραφή";

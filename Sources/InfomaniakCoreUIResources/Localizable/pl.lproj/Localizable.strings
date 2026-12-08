@@ -16,6 +16,8 @@
 /* loco:67ac7d178defcfcd7806e182 */
 "buttonLater" = "Później";
 
+"buttonLogOut" = "Wyloguj";
+
 /* loco:6840035e1687be54da004142 */
 "buttonLogin" = "Zaloguj";
 
@@ -47,10 +49,10 @@
 "buttonYes" = "Tak";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "Czy na pewno chcesz się wylogować z konta %@?";
+"confirmLogoutDescription" = "Czy na pewno chcesz się wylogować?";
 
 /* loco:6a980217030c84fddc06b772 */
-"confirmLogoutTitle" = "Wyloguj się";
+"confirmLogoutTitle" = "Wyloguj z konta “%@”";
 
 /* loco:6a4b9e65ac8f970c1e0773d4 */
 "deleteButton" = "Usuń";

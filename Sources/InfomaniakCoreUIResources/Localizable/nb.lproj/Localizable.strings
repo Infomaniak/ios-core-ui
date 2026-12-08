@@ -16,6 +16,8 @@
 /* loco:67ac7d178defcfcd7806e182 */
 "buttonLater" = "Senere";
 
+"buttonLogOut" = "Logg ut";
+
 /* loco:6840035e1687be54da004142 */
 "buttonLogin" = "Logg inn";
 
@@ -47,10 +49,10 @@
 "buttonYes" = "Ja";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "Er du sikker på at du vil logge ut fra %@?";
+"confirmLogoutDescription" = "Er du sikker på at du vil logge ut?";
 
 /* loco:6a980217030c84fddc06b772 */
-"confirmLogoutTitle" = "Logg ut";
+"confirmLogoutTitle" = "Logg ut av kontoen “%@”";
 
 /* loco:6a4b9e65ac8f970c1e0773d4 */
 "deleteButton" = "Slett";

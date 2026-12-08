@@ -16,6 +16,8 @@
 /* loco:67ac7d178defcfcd7806e182 */
 "buttonLater" = "Más tarde";
 
+"buttonLogOut" = "Cerrar sesión";
+
 /* loco:6840035e1687be54da004142 */
 "buttonLogin" = "Inicio de sesión";
 
@@ -47,10 +49,10 @@
 "buttonYes" = "Sí";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "¿Seguro que quieres desconectarte de %@?";
+"confirmLogoutDescription" = "¿Seguro que quieres desconectarte?";
 
 /* loco:6a980217030c84fddc06b772 */
-"confirmLogoutTitle" = "Cerrar sesión";
+"confirmLogoutTitle" = "Desconectar la cuenta “%@”";
 
 /* loco:6a4b9e65ac8f970c1e0773d4 */
 "deleteButton" = "Eliminar";

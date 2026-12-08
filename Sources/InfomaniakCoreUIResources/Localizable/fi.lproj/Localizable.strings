@@ -16,6 +16,8 @@
 /* loco:67ac7d178defcfcd7806e182 */
 "buttonLater" = "Myöhemmin";
 
+"buttonLogOut" = "Kirjaudu ulos";
+
 /* loco:6840035e1687be54da004142 */
 "buttonLogin" = "Kirjaudu";
 
@@ -47,10 +49,10 @@
 "buttonYes" = "Kyllä";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "Haluatko varmasti kirjautua ulos tililtä %@?";
+"confirmLogoutDescription" = "Haluatko varmasti kirjautua ulos?";
 
 /* loco:6a980217030c84fddc06b772 */
-"confirmLogoutTitle" = "Kirjaudu ulos";
+"confirmLogoutTitle" = "Kirjaudu ulos tililtä “%@”";
 
 /* loco:6a4b9e65ac8f970c1e0773d4 */
 "deleteButton" = "Poista";

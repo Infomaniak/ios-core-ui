@@ -16,6 +16,8 @@
 /* loco:67ac7d178defcfcd7806e182 */
 "buttonLater" = "Später";
 
+"buttonLogOut" = "Abmelden";
+
 /* loco:6840035e1687be54da004142 */
 "buttonLogin" = "Anmeldung";
 
@@ -47,10 +49,10 @@
 "buttonYes" = "Ja";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "Sind Sie sicher, dass Sie sich von %@ abmelden möchten?";
+"confirmLogoutDescription" = "Sind Sie sicher, dass Sie sich abmelden möchten?";
 
 /* loco:6a980217030c84fddc06b772 */
-"confirmLogoutTitle" = "Abmelden";
+"confirmLogoutTitle" = "Konto “%@” abmelden";
 
 /* loco:6a4b9e65ac8f970c1e0773d4 */
 "deleteButton" = "Löschen";
