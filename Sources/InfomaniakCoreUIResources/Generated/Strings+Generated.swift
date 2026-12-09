@@ -12,6 +12,8 @@ import Foundation
 public enum CoreUILocalizable {
   /// loco:675fea0d40923b5c440f0f52
   public static let anErrorHasOccurred = CoreUILocalizable.tr("Localizable", "anErrorHasOccurred", fallback: "An error has occurred")
+  /// loco:6984b45bc751a8f3eb0ce142
+  public static let buttonAddAccount = CoreUILocalizable.tr("Localizable", "buttonAddAccount", fallback: "Add an account")
   /// loco:6729ea9f4cb9f889f604d934
   public static let buttonCancel = CoreUILocalizable.tr("Localizable", "buttonCancel", fallback: "Cancel")
   /// loco:679237f6daa3807fa008b175
