@@ -12,6 +12,8 @@ import Foundation
 public enum CoreUILocalizable {
   /// loco:675fea0d40923b5c440f0f52
   public static let anErrorHasOccurred = CoreUILocalizable.tr("Localizable", "anErrorHasOccurred", fallback: "An error has occurred")
+  /// loco:6984b45bc751a8f3eb0ce142
+  public static let buttonAddAccount = CoreUILocalizable.tr("Localizable", "buttonAddAccount", fallback: "Add an account")
   /// loco:6729ea9f4cb9f889f604d934
   public static let buttonCancel = CoreUILocalizable.tr("Localizable", "buttonCancel", fallback: "Cancel")
   /// loco:679237f6daa3807fa008b175
@@ -24,6 +26,8 @@ public enum CoreUILocalizable {
   public static let buttonLater = CoreUILocalizable.tr("Localizable", "buttonLater", fallback: "Later")
   /// loco:6840035e1687be54da004142
   public static let buttonLogin = CoreUILocalizable.tr("Localizable", "buttonLogin", fallback: "Log in")
+  /// loco:6984b4a29f7b0df861059832
+  public static let buttonLogOut = CoreUILocalizable.tr("Localizable", "buttonLogOut", fallback: "Log out")
   /// loco:6a8ee16fe55b9ea173010902
   public static let buttonMaybe = CoreUILocalizable.tr("Localizable", "buttonMaybe", fallback: "Maybe")
   /// loco:675059634bdf0aedde06df72
@@ -43,11 +47,11 @@ public enum CoreUILocalizable {
   /// loco:67beed7f8291a886220faf53
   public static let buttonYes = CoreUILocalizable.tr("Localizable", "buttonYes", fallback: "Yes")
   /// loco:6a97ff0de31a9a18640e0262
-  public static func confirmLogoutDescription(_ p1: Any) -> String {
-    return CoreUILocalizable.tr("Localizable", "confirmLogoutDescription", String(describing: p1), fallback: "Are you sure you want to log out from %@?")
-  }
+  public static let confirmLogoutDescription = CoreUILocalizable.tr("Localizable", "confirmLogoutDescription", fallback: "Are you sure you want to log out?")
   /// loco:6a980217030c84fddc06b772
-  public static let confirmLogoutTitle = CoreUILocalizable.tr("Localizable", "confirmLogoutTitle", fallback: "Log out")
+  public static func confirmLogoutTitle(_ p1: Any) -> String {
+    return CoreUILocalizable.tr("Localizable", "confirmLogoutTitle", String(describing: p1), fallback: "Disconnect account “%@”")
+  }
   /// loco:6a4b9e65ac8f970c1e0773d4
   public static let deleteButton = CoreUILocalizable.tr("Localizable", "deleteButton", fallback: "Delete")
   /// loco:6a4b9ddc111a71c69f0998f2

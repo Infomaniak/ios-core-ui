@@ -1,6 +1,9 @@
 /* loco:675fea0d40923b5c440f0f52 */
 "anErrorHasOccurred" = "En feil har oppstått";
 
+/* loco:6984b45bc751a8f3eb0ce142 */
+"buttonAddAccount" = "Legg til en konto";
+
 /* loco:6729ea9f4cb9f889f604d934 */
 "buttonCancel" = "Avbryt";
 
@@ -15,6 +18,9 @@
 
 /* loco:67ac7d178defcfcd7806e182 */
 "buttonLater" = "Senere";
+
+/* loco:6984b4a29f7b0df861059832 */
+"buttonLogOut" = "Logg ut";
 
 /* loco:6840035e1687be54da004142 */
 "buttonLogin" = "Logg inn";
@@ -47,10 +53,10 @@
 "buttonYes" = "Ja";
 
 /* loco:6a97ff0de31a9a18640e0262 */
-"confirmLogoutDescription" = "Er du sikker på at du vil logge ut fra %@?";
+"confirmLogoutDescription" = "Er du sikker på at du vil logge ut?";
 
 /* loco:6a980217030c84fddc06b772 */
-"confirmLogoutTitle" = "Logg ut";
+"confirmLogoutTitle" = "Logg ut av kontoen “%@”";
 
 /* loco:6a4b9e65ac8f970c1e0773d4 */
 "deleteButton" = "Slett";
