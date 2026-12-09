@@ -22,9 +22,10 @@ public enum CoreUILocalizable {
   public static let buttonCreateAccount = CoreUILocalizable.tr("Localizable", "buttonCreateAccount", fallback: "Create an account")
   /// loco:67ac7d178defcfcd7806e182
   public static let buttonLater = CoreUILocalizable.tr("Localizable", "buttonLater", fallback: "Later")
-  public static let buttonLogOut = CoreUILocalizable.tr("Localizable", "buttonLogOut", fallback: "Log out")
   /// loco:6840035e1687be54da004142
   public static let buttonLogin = CoreUILocalizable.tr("Localizable", "buttonLogin", fallback: "Log in")
+  /// loco:6984b4a29f7b0df861059832
+  public static let buttonLogOut = CoreUILocalizable.tr("Localizable", "buttonLogOut", fallback: "Log out")
   /// loco:6a8ee16fe55b9ea173010902
   public static let buttonMaybe = CoreUILocalizable.tr("Localizable", "buttonMaybe", fallback: "Maybe")
   /// loco:675059634bdf0aedde06df72
